@@ -17,10 +17,7 @@ export default function Inicio({ user }) {
     });
   }, []);
 
-  const noticias = [
-    { tag: "vd", tagLabel: "Departamento", emoji: "🌿", title: "Caquetá avanza en conectividad digital para zonas rurales", desc: "El gobierno lanzó un plan para llevar internet a más de 40 veredas del departamento.", tiempo: "Hace 1 hora", autor: "Redacción CaquetáChat" },
-  ];
-  const miniNoticias = [
+   const miniNoticias = [
     { tag: "az", emoji: "🐟", tagLabel: "Naturaleza", title: "Rescate de tortugas en el Caguán", tiempo: "Hace 2 horas" },
     { tag: "ro", emoji: "🎭", tagLabel: "Cultura", title: "Festival de teatro llega a Florencia", tiempo: "Hace 4 horas" },
     { tag: "na", emoji: "⚽", tagLabel: "Deportes", title: "Caquetá FC clasifica a la final", tiempo: "Ayer" },
